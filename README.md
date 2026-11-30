@@ -141,4 +141,3 @@ GitHub: https://github.com/ashwanichaturvedi62
 
 
 
-*This project is developed for educational purposes as part of academic coursework.*
